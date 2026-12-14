@@ -1,0 +1,16 @@
+{
+  "name": "Ramadan Planner 2027",
+  "short_name": "Ramadan Planner",
+  "description": "Planner Ramadan 30 hari: ibadah, khatam, menu, budget THR, zakat, dan Lebaran.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FBF8F1",
+  "theme_color": "#0E5A43",
+  "lang": "id",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
